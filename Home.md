@@ -15,6 +15,9 @@ request.COOKIES.get('login') -> String 'True'/'False'
 request.COOKIES.get('user') -> models.User user
 在html里可以直接使用{% user.id %}之类的
 
+----update---
+coockie中还加入了user_name 和user_id
+
 ## music
 model是Track
 包含title,album,artist,lyrics...
