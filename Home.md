@@ -16,5 +16,9 @@ request.COOKIES.get('user') -> models.User user
 在html里可以直接使用{% user.id %}之类的
 
 ## music
+model是Track
+包含title,album,artist,lyrics...
 
 ## playlist
+与user是many-to-many-field。
+在user中，created_list对应playlist中的owner，是创建的歌单；marked_list对应playlist中的marked_by，是收藏的歌单
