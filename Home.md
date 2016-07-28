@@ -2,7 +2,7 @@ Welcome to the Back-End-Web wiki!
 
 Models:
 - User(online)
-- Music(music)
+- Track(music)
 - Play list(playlist)
 
 APIs
